@@ -40,7 +40,7 @@ A feature-rich, open-source Minecraft launcher built with Rust and egui. Fast, l
 
 ```bash
 git clone https://github.com/6space7/rabbit-Launcher.git
-cd minecraft-rabbit
+cd rabbit-Launcher
 cargo run --release
 ```
 
@@ -63,7 +63,7 @@ All instances, configs, downloaded assets, and Java installations are stored the
 ## Project Structure
 
 ```
-minecraft-rabbit/
+rabbit-Launcher/
 ├── Cargo.toml                        # Dependencies and build config
 ├── assets/
 │   └── minecraft-rabbit-pack.zip     # Bundled Minecraft resource pack
@@ -140,7 +140,7 @@ Minecraft Rabbit is open source and contributions are welcome. Whether it's a bu
 
 ### Reporting Issues
 
-Found a bug or have a feature request? [Open an issue](https://github.com/your-username/minecraft-rabbit/issues) with a clear description and steps to reproduce.
+Found a bug or have a feature request? [Open an issue](https://github.com/6space7/rabbit-Launcher/issues) with a clear description and steps to reproduce.
 
 ---
 
