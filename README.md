@@ -39,7 +39,7 @@ A feature-rich, open-source Minecraft launcher built with Rust and egui. Fast, l
 ### Build & Run
 
 ```bash
-git clone https://github.com/your-username/minecraft-rabbit.git
+git clone https://github.com/6space7/rabbit-Launcher.git
 cd minecraft-rabbit
 cargo run --release
 ```
