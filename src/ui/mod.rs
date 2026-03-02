@@ -1,0 +1,11 @@
+pub mod accounts;
+pub mod components;
+pub mod home;
+pub mod instance_create;
+pub mod instance_detail;
+pub mod instances;
+pub mod mods_browser;
+pub mod settings;
+pub mod sidebar;
+pub mod theme;
+pub mod toast;
